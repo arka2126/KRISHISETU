@@ -1,0 +1,13 @@
+{
+  "name": "krishisetu",
+  "version": "1.0.0",
+  "description": "KrishiSetu - Digital National Agriculture Market Platform",
+  "private": true,
+  "scripts": {
+    "start:ai": "cd ai-service && ./start.sh",
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm run dev",
+    "train:ai": "cd ai-service && ./venv/bin/python train_all.py",
+    "test:ai": "cd ai-service && ./venv/bin/pytest"
+  }
+}
